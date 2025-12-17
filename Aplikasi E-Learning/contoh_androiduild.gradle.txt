@@ -1,0 +1,19 @@
+// Tambahkan ini di dalam blok 'dependencies' di file build.gradle (Module: app)
+
+// Desain dan Komponen UI
+implementation 'com.google.android.material:material:1.12.0'
+implementation 'androidx.constraintlayout:constraintlayout:2.1.4'
+
+// Networking (Retrofit & Gson Converter)
+// Retrofit adalah library untuk membuat HTTP client dengan mudah
+implementation 'com.squareup.retrofit2:retrofit:2.9.0'
+// Gson Converter digunakan untuk mengubah JSON response menjadi objek Java (POJO)
+implementation 'com.squareup.retrofit2:converter-gson:2.9.0'
+// Logging Interceptor (opsional, tapi sangat berguna untuk debugging)
+// Ini akan menampilkan detail request dan response API di Logcat
+implementation 'com.squareup.okhttp3:logging-interceptor:4.9.3'
+
+// ViewModel dan LiveData (opsional, tapi direkomendasikan untuk arsitektur yang baik)
+implementation 'androidx.lifecycle:lifecycle-viewmodel-ktx:2.7.0'
+implementation 'androidx.lifecycle:lifecycle-livedata-ktx:2.7.0'
+
